@@ -1,0 +1,6 @@
+{
+    "Maria": {"department": "Sales", "info": {"salary": 52000, "years": 3}},
+    "James": {"department": "IT", "info": {"salary": 68000, "years": 6}},
+    "Lena": {"department": "Sales", "info": {"salary": 47000, "years": 1}},
+    "Omar": {"department": "HR", "info": {"salary": 55000, "years": 4}}
+}
